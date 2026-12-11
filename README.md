@@ -300,7 +300,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 **Cielo Bryant**
 - LinkedIn: [cielo-bryant](https://linkedin.com/in/cielo-bryant)
-- GitHub: [@yourusername](https://github.com/yourusername)
 
 ---
 
